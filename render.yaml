@@ -1,0 +1,21 @@
+services:
+    - type: web
+      name: 31-web
+
+      autoDeploy: true
+      branch: main
+      buildCommand: npm ci && npm run build --workspace=@31/web
+      runtime: static
+      staticPublishPath: apps/web/dist
+      domains:
+          - 31.brandonscott.me
+      envVars:
+          - key: VITE_API_URL
+            value: https://bscott-31-api.tuns.sh
+          # Safe to commit: it can only send events, and it's public in the built site.
+          - key: VITE_POSTHOG_KEY
+            value: phc_vCNrdZsaQaafgGAe32sFjJaH3AVWWCEbgZoXrBbqHVxh
+      routes:
+          - type: rewrite
+            source: /*
+            destination: /index.html

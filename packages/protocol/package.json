@@ -1,0 +1,17 @@
+{
+    "description": "Wire messages and schemas shared by the 31 server and client",
+    "type": "module",
+    "dependencies": {
+        "@31/engine": "*",
+        "zod": "4.6.5"
+    },
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "name": "@31/protocol",
+    "private": true,
+    "scripts": {
+        "typecheck": "tsc --noEmit"
+    },
+    "version": "0.0.0"
+}
