@@ -11,7 +11,7 @@ services:
           - 31.brandonscott.me
       envVars:
           - key: VITE_API_URL
-            value: https://bscott-31-api.tuns.sh
+            value: https://31-api.brandonscott.me
           # Safe to commit: it can only send events, and it's public in the built site.
           - key: VITE_POSTHOG_KEY
             value: phc_vCNrdZsaQaafgGAe32sFjJaH3AVWWCEbgZoXrBbqHVxh
